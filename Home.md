@@ -3,7 +3,7 @@
 
 ## Local development 
 
-This is python flask app with postgresql that is inside a docker container.
+This is python flask app with postgresql contained in a docker container.
 Use this comands to run the app locally.
 
 `sudo docker-compose build`
